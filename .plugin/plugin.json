@@ -1,0 +1,23 @@
+{
+  "name": "runmap",
+  "version": "1.0.0",
+  "description": "Running route planner: loops by distance or time through parks and along water, splits for a target time, water on the way, GPX and FIT files.",
+  "author": {
+    "name": "Runmap",
+    "email": "team@biking.network",
+    "url": "https://runmap.app"
+  },
+  "homepage": "https://runmap.app/mcp",
+  "repository": "https://github.com/bikingnetwork/runmap-mcp",
+  "license": "MIT",
+  "keywords": [
+    "running",
+    "route-planner",
+    "maps",
+    "gpx",
+    "fit",
+    "training",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://runmap.app/privacy/"
+}

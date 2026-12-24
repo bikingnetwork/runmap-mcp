@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.runmap/runs",
+  "title": "Runmap: running route planner",
+  "description": "Plan runs on a live map in the chat: loops by distance or time, splits, water on the way, GPX/FIT.",
+  "version": "1.0.0",
+  "websiteUrl": "https://runmap.app/mcp",
+  "icons": [
+    {
+      "src": "https://runmap.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://runmap.app/mcp"
+    }
+  ]
+}

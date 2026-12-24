@@ -1,0 +1,15 @@
+{
+  "name": "runmap",
+  "description": "MCP server of Runmap for Claude Code.",
+  "owner": {
+    "name": "Runmap",
+    "email": "team@biking.network"
+  },
+  "plugins": [
+    {
+      "name": "runmap",
+      "source": "./",
+      "description": "Free running route planner with a live map in the chat."
+    }
+  ]
+}

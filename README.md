@@ -6,6 +6,7 @@
   <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Runmap&connectorUrl=https%3A%2F%2Frunmap.app%2Fmcp"><img src="https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Add to Claude"></a>
   <a href="https://runmap.app/mcp"><img src="https://img.shields.io/badge/How_to-connect-10142B?style=for-the-badge" alt="How to connect"></a>
   <a href="https://runmap.app"><img src="https://img.shields.io/badge/runmap.app-1F3BFF?style=for-the-badge" alt="runmap.app"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-bikingnetwork-runmap-mcp-2aec64a0"><img src="https://mcp-index.tensorblock.co/v1/servers/github-bikingnetwork-runmap-mcp-2aec64a0/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 # Runmap MCP
